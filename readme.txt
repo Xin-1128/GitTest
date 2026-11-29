@@ -1,1 +1,1 @@
-This is the original content.
+This line is modified by collaborator.
